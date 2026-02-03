@@ -1,0 +1,37 @@
+{
+  "name": "p-lates5c",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jalenjaloney/p-lates5C.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jalenjaloney/p-lates5C/issues"
+  },
+  "homepage": "https://github.com/jalenjaloney/p-lates5C#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.76.1",
+    "@tailwindcss/postcss": "^4.1.16",
+    "autoprefixer": "^10.4.21",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "postcss-cli": "^11.0.1",
+    "react-router-dom": "^7.9.4",
+    "tailwindcss": "^4.1.16"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
